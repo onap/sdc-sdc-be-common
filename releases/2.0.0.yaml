@@ -1,0 +1,5 @@
+distribution_type: 'maven'
+version: '2.0.0'
+project: 'sdc-be-common'
+log_dir: 'sdc-sdc-be-common-maven-stage-master/1363/'
+ref: 'a65e1660593d0df514d2b97c4004d4371e259015'
